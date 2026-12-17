@@ -19,7 +19,7 @@ public class DatabaseConnection {
     private static final String DB_USER = "root";
 
     // Replace YOUR_PASSWORD with your password.
-    private static final String DB_PASSWORD = "Judegerry@1705";
+    private static final String DB_PASSWORD = "YOUR_PASSWORD";
 
     // Open database connection
     public static Connection getConnection() throws SQLException {
